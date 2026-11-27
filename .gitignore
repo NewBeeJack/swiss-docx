@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.pdf
+~$*.docx
+tmp/
+.DS_Store
